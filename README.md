@@ -13,7 +13,7 @@ Three complete recitations (114 suras) cut into one mp3 per ayah, with timing fi
 A charitable endowment (waqf). **Free use only: not for sale, not for paid apps.**
 
 ## What is here
-- **Audio** — in [Releases](https://github.com/Dafa-Alla/sudanese-reciters-ayah-by-ayah/releases): `<id>-ayah-mp3.zip` (6348 files each: 6236 ayat + 112 basmalas). Names: `SSSAAA.mp3` (sura, ayah, 3 digits each), basmala = `SSS000.mp3`. 22.05 kHz stereo, 64 kbps. Checksums in `SHA256SUMS`.
+- **Audio** — in [Releases](https://github.com/Dafa-Alla/sudanese-reciters-ayah-by-ayah/releases): two zips per reciter, `<id>-suras-001-0NN.zip` and `<id>-suras-0NN-114.zip` (6348 files per reciter in total: 6236 ayat + 112 basmalas; unzip both into the same folder). Names: `SSSAAA.mp3` (sura, ayah, 3 digits each), basmala = `SSS000.mp3`. 22.05 kHz stereo, 64 kbps. Checksums in `SHA256SUMS`.
 - **`timings/<id>.json`** — start/end (seconds) of every ayah inside the full-sura recording on archive.org (file md5 included, so the offsets are reproducible), plus `joined_to_next`.
 - **`tools/`** — the Python scripts used (MIT): download, align, cut, verify. They need `ffmpeg`, `numpy`, and two env vars: `QURAN_TEXT` (Hafs text, one ayah per line) and `QURAN_LAYOUT` (sura layout json). The Quran text is not bundled.
 
