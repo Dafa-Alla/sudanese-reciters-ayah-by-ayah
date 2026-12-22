@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these recordings, please credit the reciters and this repository."
+title: "Sudanese Quran reciters, ayah by ayah (audio + timings)"
+abstract: "Complete Quran recitations by Muhammad Othman Haj Ali, Ahmed Muhammad Taher and Abdulhaleem Hussain, cut into one mp3 per ayah with timing JSON. Free, non-commercial."
+authors:
+  - given-names: "Dafa-Alla"
+    family-names: "Gismalla"
+keywords: [quran, quran-audio, ayah-by-ayah, recitation, sudan, hafs, timestamps, dataset]
+license: CC-BY-NC-ND-4.0
+date-released: 2026-12-22
+repository-code: "https://github.com/Dafa-Alla/sudanese-reciters-ayah-by-ayah"
+url: "https://github.com/Dafa-Alla/sudanese-reciters-ayah-by-ayah"

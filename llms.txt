@@ -1,0 +1,9 @@
+# Sudanese Quran reciters, ayah by ayah
+
+> Free, non-commercial Quran audio: three complete recitations (114 suras) by Sudanese reciters, cut into one mp3 per ayah, with timing JSON. Arabic: تلاوات سودانية مقطّعة آية آية.
+
+- Reciters: Muhammad Othman Haj Ali (hajali), Ahmed Muhammad Taher (taher), Abdulhaleem Hussain (halim).
+- Audio: GitHub Releases, `<id>-ayah-mp3.zip`, files named SSSAAA.mp3 (basmala = SSS000.mp3), 6348 files per reciter.
+- Timings: `timings/<id>.json`, seconds inside the full-sura recording, plus `joined_to_next` (ayat recited without a pause).
+- Tools: `tools/` (Python, MIT). Audio and timings: CC BY-NC-ND 4.0, not for sale or paid apps (see LICENSE-AUDIO.md).
+- Docs: README.md
